@@ -1,0 +1,37 @@
+#Container {
+    padding-top: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    flex-grow: 1;
+}
+
+#ScorePanel {
+    position: absolute;
+    left: 50%;
+    translate: -50% 0;
+}
+
+#CoinsPanel {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+}
+
+#GameOverContainer {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+#StartPanel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
+
+#StartLabel {
+    font-size: 48px;
+    display: flex;
+}

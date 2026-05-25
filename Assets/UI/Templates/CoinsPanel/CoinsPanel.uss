@@ -1,0 +1,14 @@
+#CoinsPanel {
+    flex-direction: row;
+}
+
+#CoinIcon {
+    width: 50px;
+    height: 50px;
+    margin-right: 16px;
+    background-image: url("project://database/Assets/Imported%20Assets/2DRPK/Sprites/coin-animation.png?fileID=8980438598086963491&guid=ede4b03d4049f481a80ce6756418b385&type=3#coin-animation_0");
+}
+
+#CoinsLabel {
+    flex-grow: 1;
+}

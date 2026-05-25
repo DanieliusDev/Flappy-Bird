@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Global.uss?fileID=7433441132597879392&amp;guid=8214f66f6ab79a74da644e8b0978ea85&amp;type=3#Global" />
+    <Style src="project://database/Assets/UI/Templates/CoinsPanel/CoinsPanel.uss?fileID=7433441132597879392&amp;guid=de4cdca8e016b2748985cf5d0aa599a3&amp;type=3#CoinsPanel" />
+    <ui:VisualElement name="CoinsPanel" class="Panel">
+        <ui:VisualElement name="CoinIcon" />
+        <ui:Label text="0&#10;" name="CoinsLabel" />
+    </ui:VisualElement>
+</ui:UXML>

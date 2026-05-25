@@ -1,0 +1,17 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="CharacterSelectPanel" src="project://database/Assets/UI/Templates/CharacterSelectPanel/CharacterSelectPanel.uxml?fileID=9197481963319205126&amp;guid=c6d9e0b1baebc2c4bac5b010b7d7b19e&amp;type=3#CharacterSelectPanel"/>
+    <ui:Template name="CoinsPanel" src="project://database/Assets/UI/Templates/CoinsPanel/CoinsPanel.uxml?fileID=9197481963319205126&amp;guid=942a6304341880746a802d43e95ab663&amp;type=3#CoinsPanel"/>
+    <Style src="project://database/Assets/UI/Documents/MainMenu/MainMenu.uss?fileID=7433441132597879392&amp;guid=138e8cf864f566e41a9d0c39f61a9b7f&amp;type=3#MainMenu"/>
+    <Style src="project://database/Assets/UI/Global.uss?fileID=7433441132597879392&amp;guid=8214f66f6ab79a74da644e8b0978ea85&amp;type=3#Global"/>
+    <ui:VisualElement name="Container">
+        <ui:VisualElement name="Panel">
+            <ui:Instance template="CharacterSelectPanel" name="CharacterSelectPanel"/>
+            <ui:VisualElement name="MenuPanel" style="flex-grow: 1;">
+                <ui:Label text="Flappy Bird" name="HeaderLabel" class="header Header" style="-unity-text-align: upper-left; color: rgb(39, 186, 49);"/>
+                <ui:Button text="Play&#10;" name="PlayButton"/>
+                <ui:Button text="Quit" name="QuitButton"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Instance template="CoinsPanel" name="CoinsPanel"/>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,17 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="ScorePanel" src="project://database/Assets/UI/Templates/ScorePanel/ScorePanel.uxml?fileID=9197481963319205126&amp;guid=d0ec70170eb106f41b2a2b51ecd1ebb9&amp;type=3#ScorePanel" />
+    <ui:Template name="CoinsPanel" src="project://database/Assets/UI/Templates/CoinsPanel/CoinsPanel.uxml?fileID=9197481963319205126&amp;guid=942a6304341880746a802d43e95ab663&amp;type=3#CoinsPanel" />
+    <ui:Template name="GameOverPanel" src="project://database/Assets/UI/Templates/GameOverPanel/GameOverPanel.uxml?fileID=9197481963319205126&amp;guid=f0d448e8defcd034184bd8374c1364d7&amp;type=3#GameOverPanel" />
+    <Style src="project://database/Assets/UI/Global.uss?fileID=7433441132597879392&amp;guid=8214f66f6ab79a74da644e8b0978ea85&amp;type=3#Global" />
+    <Style src="project://database/Assets/UI/Documents/Game/Game.uss?fileID=7433441132597879392&amp;guid=6815edf73bb045e4c9abd5cb7c1fef9d&amp;type=3#Game" />
+    <ui:VisualElement name="Container">
+        <ui:Instance template="ScorePanel" name="ScorePanel" />
+        <ui:Instance template="CoinsPanel" name="CoinsPanel" />
+        <ui:VisualElement name="GameOverContainer">
+            <ui:Instance template="GameOverPanel" name="GameOverPanel" style="display: none;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="StartPanel" class="Panel" style="flex-grow: 1;">
+            <ui:Label text="Jump to start game" name="StartLabel" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

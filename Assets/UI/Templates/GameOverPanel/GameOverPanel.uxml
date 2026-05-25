@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Templates/GameOverPanel/GameOverPanel.uss?fileID=7433441132597879392&amp;guid=282cee8cc431810459d0e92d89a44198&amp;type=3#GameOverPanel" />
+    <Style src="project://database/Assets/UI/Global.uss?fileID=7433441132597879392&amp;guid=8214f66f6ab79a74da644e8b0978ea85&amp;type=3#Global" />
+    <ui:VisualElement name="GameOverPanel" enabled="true" class="Panel">
+        <ui:Label text="You Lose!" name="GameOverLabel" style="font-size: 64px; margin-bottom: 16px;" />
+        <ui:Button text="Restart" name="RestartButton" />
+        <ui:Button text="Main Menu" name="MainMenuButton" />
+    </ui:VisualElement>
+</ui:UXML>

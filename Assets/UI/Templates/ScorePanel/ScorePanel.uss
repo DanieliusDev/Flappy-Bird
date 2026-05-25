@@ -1,0 +1,11 @@
+#ScorePanel {
+    align-items: center;
+}
+
+#ScoreLabel {
+    font-size: 48px;
+}
+
+#HighScoreLabel {
+    font-size: 32px;
+}

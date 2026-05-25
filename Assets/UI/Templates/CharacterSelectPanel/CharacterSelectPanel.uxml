@@ -1,0 +1,13 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Templates/CharacterSelectPanel/CharacterSelectPanel.uss?fileID=7433441132597879392&amp;guid=d8b8d33c3f8287e4b91676f196e83d76&amp;type=3#CharacterSelectPanel"/>
+    <Style src="project://database/Assets/UI/Global.uss?fileID=7433441132597879392&amp;guid=8214f66f6ab79a74da644e8b0978ea85&amp;type=3#Global"/>
+    <ui:VisualElement name="CharacterSelectPanel" class="Panel">
+        <ui:Label text="Characters" name="ChatacterSelectLabel" style="-unity-font-style: bold;"/>
+        <ui:VisualElement name="CharacterList" style="flex-grow: 1;">
+            <ui:Button name="PreviousCharacterButton" class="IconButton"/>
+            <ui:VisualElement name="SelectedCharacterImage" style="background-image: url(&quot;project://database/Assets/Imported%20Assets/Pixel%20Bird/PNG/bird1/bird101.png?fileID=2800000&amp;guid=c17cbe806ce57714c89166f5b7d8b572&amp;type=3#bird101&quot;); width: 256px; height: 256px;"/>
+            <ui:Button name="NextCharacterButton" enabled="true" class="IconButton" style="background-image: url(&quot;project://database/Assets/UI/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=-1087164816274819069&amp;guid=a59bbe51cb3bbb24c9e1818a763da14b&amp;type=3#arrow-right@2x&quot;);"/>
+        </ui:VisualElement>
+        <ui:Button text="Selected" name="CharacterSelectButton" enabled="false"/>
+    </ui:VisualElement>
+</ui:UXML>

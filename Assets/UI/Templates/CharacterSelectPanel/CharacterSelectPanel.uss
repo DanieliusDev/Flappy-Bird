@@ -1,0 +1,34 @@
+
+#CharacterSelectPanel {
+    align-items: center;
+    flex-grow: 1;
+}
+
+#ChatacterSelectLabel {
+    font-size: 64px;
+}
+
+#PreviousCharacterButton {
+    width: 128px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=-1008301579157283121&guid=a59bbe51cb3bbb24c9e1818a763da14b&type=3#arrow-left@2x");
+}
+
+#NextCharacterButton {
+    width: 128px;
+    height: 128px;
+    background-image: url("project://database/Assets/UI/UnityThemes/UnityDefaultRuntimeTheme.tss?fileID=-1087164816274819069&guid=a59bbe51cb3bbb24c9e1818a763da14b&type=3#arrow-right@2x");
+}
+
+#CharacterList {
+    flex-direction: row;
+    align-items: center;
+}
+
+#CharacterSelectButton {
+    background-color: rgb(53, 170, 34);
+}
+
+#CharacterSelectButton:hover {
+    background-color: rgb(48, 119, 37);
+}

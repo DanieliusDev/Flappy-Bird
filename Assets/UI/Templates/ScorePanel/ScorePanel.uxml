@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Templates/ScorePanel/ScorePanel.uss?fileID=7433441132597879392&amp;guid=4f14050a5bc35ed429a722751aea4e04&amp;type=3#ScorePanel" />
+    <Style src="project://database/Assets/UI/Global.uss?fileID=7433441132597879392&amp;guid=8214f66f6ab79a74da644e8b0978ea85&amp;type=3#Global" />
+    <ui:VisualElement name="ScorePanel" class="Panel">
+        <ui:Label text="Score: 0" name="ScoreLabel" />
+        <ui:Label text="High Score: 0" name="HighScoreLabel" />
+    </ui:VisualElement>
+</ui:UXML>
